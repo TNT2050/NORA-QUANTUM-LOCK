@@ -17,7 +17,7 @@ A security project with three coordinated products sharing one audited cryptogra
 
 ## Current milestone
 
-**0.1 — Secure file-encryption core scaffold.** This is an early development starting point, not a certified product. Do not use it to protect production or irreplaceable data until independent review and security testing are complete.
+**0.2 — PQC provider adapter scaffold.** This is an early development starting point, not a certified product. Do not use it to protect production or irreplaceable data until independent review and security testing are complete.
 
 ## Development
 
@@ -35,9 +35,9 @@ pytest
 - [x] Define product scope and security boundaries.
 - [ ] Implement and test authenticated file encryption.
 - [ ] Review key lifecycle and secret handling.
-- [ ] Integrate ML-KEM / ML-DSA through a vetted provider.
+- [x] Add guarded ML-KEM-768 / ML-DSA-65 provider adapter (runtime provider setup and tests still required).
 - [ ] Build networking on standard TLS 1.3 infrastructure.
 - [ ] Add AI Sentinel monitoring without cryptographic authority.
 - [ ] Independent security review, fuzzing, and penetration testing.
 
-Never publish secrets, private keys, recovery phrases, or customer data in issues.
+See [post-quantum provider setup](docs/POST_QUANTUM_PROVIDER.md).\n\nNever publish secrets, private keys, recovery phrases, or customer data in issues.
